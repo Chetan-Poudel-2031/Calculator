@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #14181F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container{
+    height: auto;
+    width: 30rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #1A1F29;
+    border-radius: 2rem;
+    padding: 1.5rem 1rem 1.5rem 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+.display{
+    min-height: 8rem;
+    width: 95%;
+    border: 0.01rem solid gray;
+    border-radius: 2rem;
+    margin-bottom: 1rem;
+    background-color: #0C1017;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    color: white;
+    font-size: 1.5rem;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: flex-end; /* Aligns text to the right */
+    align-items: center;     /* Centers text vertically */
+    padding: 0 1.5rem;        /* Adds space inside the border */
+    font-size: 2rem;
+    color: white;
+    word-break: break-all;     /* Prevents long numbers from overflowing */
+    box-sizing: border-box;
+}
+
+.values{
+    height: 70%;
+    width: 95%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.row1, .row2, .row3, .row4, .row5{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.row6{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 0.5rem;
+}
+.row6 button{
+    flex: 1;
+    font-weight: bold;
+}
+
+.values button{
+    height: 3rem;
+    width: 5rem;
+    border-radius: 0.5rem;
+    background-color: #232B38;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+button[data-value="C"], button[data-value="DEL"]{
+    color: #D24F60;
+}
+
+button[data-value="="]{
+    background-color: #50B3FF;
+    color: black;
+}
+
+button[data-value="sqrt"], button[data-value="sin"], button[data-value="cos"], button[data-value="tan"], button[data-value="log"], button[data-value="π"]{
+    color: #514ED4;
+}
+
+button[data-value="^"], button[data-value="("], button[data-value=")"], button[data-value="+"], button[data-value="-"], button[data-value="x"], button[data-value="÷"]{
+    color: #4a8eb8;
+}
+
+
+.values button:hover{
+    background-color: #232b3891;
+}
